@@ -57,10 +57,42 @@
     <string name="adviceText23">A magnesium salt bath relaxes your body on a chemical level before bed.</string>
     <string name="adviceText24">A drop of lavender essential oil on your pillow is an aromatherapy classic for sleep.</string>
     <string name="adviceText25">Eat your last meal at least 3 hours before bed so your body can rest, not digest.</string>
-    <string name="adviceText26">If your neighbors are loud or there\'s traffic, don't just endure it—use protection.</string>
+    <string name="adviceText26">If your neighbors are loud or there\'s traffic, don\'t just endure it—use protection.</string>
     <string name="adviceText27">Don\'t sleep until noon on Saturdays. A shift of over 2 hours causes "social jet lag."</string>
     <string name="adviceText28">5 minutes of focusing on your breath lowers the activity of your "thinking" brain.</string>
     <string name="adviceText29">Set your devices to "Do Not Disturb" mode automatically starting at 10 PM.</string>
     <string name="adviceText30">Compare how you feel today to 30 days ago. You’ve leveled up!</string>
+
+
+    <string name="day1">Day 1</string>
+    <string name="day2">Day 2</string>
+    <string name="day3">Day 3</string>
+    <string name="day4">Day 4</string>
+    <string name="day5">Day 5</string>
+    <string name="day6">Day 6</string>
+    <string name="day7">Day 7</string>
+    <string name="day8">Day 8</string>
+    <string name="day9">Day 9</string>
+    <string name="day10">Day 10</string>
+    <string name="day11">Day 11</string>
+    <string name="day12">Day 12</string>
+    <string name="day13">Day 13</string>
+    <string name="day14">Day 14</string>
+    <string name="day15">Day 15</string>
+    <string name="day16">Day 16</string>
+    <string name="day17">Day 17</string>
+    <string name="day18">Day 18</string>
+    <string name="day19">Day 19</string>
+    <string name="day20">Day 20</string>
+    <string name="day21">Day 21</string>
+    <string name="day22">Day 22</string>
+    <string name="day23">Day 23</string>
+    <string name="day24">Day 24</string>
+    <string name="day25">Day 25</string>
+    <string name="day26">Day 26</string>
+    <string name="day27">Day 27</string>
+    <string name="day28">Day 28</string>
+    <string name="day29">Day 29</string>
+    <string name="day30">Day 30</string>
 
 </resources>

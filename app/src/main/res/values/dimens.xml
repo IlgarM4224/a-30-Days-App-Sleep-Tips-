@@ -3,4 +3,10 @@
     <dimen name="padding_small">8.dp</dimen>
     <dimen name="padding_medium">16.dp</dimen>
     <dimen name="padding_large">32.dp</dimen>
+
+    <dimen name="image_height">194.dp</dimen>
+
+    <dimen name="shape_small">8.dp</dimen>
+    <dimen name="shape_medium">16.dp</dimen>
+    <dimen name="shape_large">32.dp</dimen>
 </resources>

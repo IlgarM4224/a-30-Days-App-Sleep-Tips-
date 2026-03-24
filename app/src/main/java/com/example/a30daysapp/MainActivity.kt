@@ -4,8 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.tooling.preview.Preview
+import com.example.a30daysapp.ui.screens.SleepTipScreen
 import com.example.a30daysapp.ui.theme.A30DaysAppTheme
 
 class MainActivity : ComponentActivity() {
@@ -14,19 +13,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             A30DaysAppTheme {
-                A30dayApp()
+                SleepTipScreen()
             }
         }
     }
-}
-
-@Composable
-fun A30dayApp(){
-
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    A30dayApp()
 }
