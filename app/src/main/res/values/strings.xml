@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">A 30 Days App</string>
+
+    <string name="advice1">The 15-Minute Rule</string>
+    <string name="advice2">Digital Sunset</string>
+    <string name="advice3">Magic Socks</string>
+    <string name="advice4">Caffeine Cut-off</string>
+    <string name="advice5">Optimal Temperature</string>
+    <string name="advice6">"Brain Dump" Ritual</string>
+    <string name="advice7">Magnesium for Dinner</string>
+    <string name="advice8">Light Alarm</string>
+    <string name="advice9">Bed is for Sleep Only</string>
+    <string name="advice10">Weighted Blanket</string>
+    <string name="advice11">Power Nap (20 min)</string>
+    <string name="advice12">Sleep Mask</string>
+    <string name="advice13">4–7–8 Breathing</string>
+    <string name="advice14">Alcohol Myth</string>
+    <string name="advice15">Evening Yoga</string>
+    <string name="advice16">White Noise</string>
+    <string name="advice17">Morning Vitamin D</string>
+    <string name="advice18">Pillow Refresh</string>
+    <string name="advice19">No Late-Night Gym</string>
+    <string name="advice20">Herbal Tea</string>
+    <string name="advice21">Humidity Control</string>
+    <string name="advice22">Smart Alarm</string>
+    <string name="advice23">Epsom Salt Bath</string>
+    <string name="advice24">Lavender Scent</string>
+    <string name="advice25">Dinner Timing</string>
+    <string name="advice26">Earplugs</string>
+    <string name="advice27">Weekend Consistency</string>
+    <string name="advice28">Meditation</string>
+    <string name="advice29">DND Mode</string>
+    <string name="advice30">Monthly Review</string>
+
+    <string name="adviceText1">Can’t fall asleep within 15 minutes? Get up, go to another room, and read a book under dim light.</string>
+    <string name="adviceText2">Put away your smartphone 1 hour before bed. Blue light suppresses melatonin.</string>
+    <string name="adviceText3">Warm feet help dilate blood vessels, which allows your body to drop its core temperature for sleep.</string>
+    <string name="adviceText4">Your last cup of coffee should be at least 8–10 hours before bed. Caffeine is sneaky!</string>
+    <string name="adviceText5">The ideal bedroom temperature is 18–20°C. A cool environment leads to deeper rest.</string>
+    <string name="adviceText6">Write down all your worries and plans for tomorrow in a notebook to "unload" your mind.</string>
+    <string name="adviceText7">Foods like bananas, nuts, or seeds at dinner help your muscles relax.</string>
+    <string name="adviceText8">Wake up to light instead of a loud siren. The sun is your best natural alarm clock.</string>
+    <string name="adviceText9">Don’t work or eat in bed. Your brain should associate it only with rest.</string>
+    <string name="adviceText10">Deep pressure stimulation helps lower cortisol (the stress hormone) levels.</string>
+    <string name="adviceText11">If you nap during the day, set a timer for 20 minutes. Any longer and you\'ll wake up groggy.</string>
+    <string name="adviceText12">Even dim light from a TV standby LED disturbs the brain. Total darkness is a must.</string>
+    <string name="adviceText13">Inhale for 4, hold for 7, exhale for 8. This literally "switches off" your nervous system.</string>
+    <string name="adviceText14">Alcohol might help you fall asleep, but it ruins your deep sleep phase. You won\'t feel rested</string>
+    <string name="adviceText15">5 minutes of light stretching will release muscle tension after a long workday.</string>
+    <string name="adviceText16">The sound of rain or a fan masks sudden sharp noises from the street.</string>
+    <string name="adviceText17">10 minutes of morning sun sets your "internal clock" for the upcoming evening.</string>
+    <string name="adviceText18">If your pillow is over 2 years old, it no longer supports your neck. Time for a new one!</string>
+    <string name="adviceText19">Finish your workout at least 3 hours before bed; otherwise, adrenaline will keep you awake.</string>
+    <string name="adviceText20">Chamomile or lemon balm are gentle, natural sedatives to end your day.</string>
+    <string name="adviceText21">Dry air irritates your throat and nose. Keep humidity around 50%.</string>
+    <string name="adviceText22">Use apps or wearables that wake you up during your light sleep phase.</string>
+    <string name="adviceText23">A magnesium salt bath relaxes your body on a chemical level before bed.</string>
+    <string name="adviceText24">A drop of lavender essential oil on your pillow is an aromatherapy classic for sleep.</string>
+    <string name="adviceText25">Eat your last meal at least 3 hours before bed so your body can rest, not digest.</string>
+    <string name="adviceText26">If your neighbors are loud or there\'s traffic, don't just endure it—use protection.</string>
+    <string name="adviceText27">Don\'t sleep until noon on Saturdays. A shift of over 2 hours causes "social jet lag."</string>
+    <string name="adviceText28">5 minutes of focusing on your breath lowers the activity of your "thinking" brain.</string>
+    <string name="adviceText29">Set your devices to "Do Not Disturb" mode automatically starting at 10 PM.</string>
+    <string name="adviceText30">Compare how you feel today to 30 days ago. You’ve leveled up!</string>
+
+</resources>
